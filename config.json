@@ -1,10 +1,10 @@
 {
   "serverName": "EnderMc",
-  "serverIp": "free.skyracloud.in:20045",
-  "bedrockPort": 20045,
+  "serverIp": "endermc.rybernt.fun",
+  "bedrockPort": 35567,
   "bedrockPlayersCanJoin": true, 
   "discordLink": "https://discord.gg/5jgZ7vuQR",
   "logoPath": "1765857106626-removebg-preview.png",
-  "defaultColour": "red",
+  "defaultColour": "purple",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }
